@@ -1,7 +1,24 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\TP KPL SEMS 4\\TP_MODUL10_103022400134\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{238DBC3F-9461-5BC0-31D4-1395A6DF88DB}|TP_MODUL10_103022400134\\TP_MODUL10_103022400134.csproj|d:\\tp kpl sems 4\\tp_modul10_103022400134\\tp_modul10_103022400134\\filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238DBC3F-9461-5BC0-31D4-1395A6DF88DB}|TP_MODUL10_103022400134\\TP_MODUL10_103022400134.csproj|solutionrelative:tp_modul10_103022400134\\filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238DBC3F-9461-5BC0-31D4-1395A6DF88DB}|TP_MODUL10_103022400134\\TP_MODUL10_103022400134.csproj|d:\\tp kpl sems 4\\tp_modul10_103022400134\\tp_modul10_103022400134\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238DBC3F-9461-5BC0-31D4-1395A6DF88DB}|TP_MODUL10_103022400134\\TP_MODUL10_103022400134.csproj|solutionrelative:tp_modul10_103022400134\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238DBC3F-9461-5BC0-31D4-1395A6DF88DB}|TP_MODUL10_103022400134\\TP_MODUL10_103022400134.csproj|d:\\tp kpl sems 4\\tp_modul10_103022400134\\tp_modul10_103022400134\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238DBC3F-9461-5BC0-31D4-1395A6DF88DB}|TP_MODUL10_103022400134\\TP_MODUL10_103022400134.csproj|solutionrelative:tp_modul10_103022400134\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238DBC3F-9461-5BC0-31D4-1395A6DF88DB}|TP_MODUL10_103022400134\\TP_MODUL10_103022400134.csproj|d:\\tp kpl sems 4\\tp_modul10_103022400134\\tp_modul10_103022400134\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238DBC3F-9461-5BC0-31D4-1395A6DF88DB}|TP_MODUL10_103022400134\\TP_MODUL10_103022400134.csproj|solutionrelative:tp_modul10_103022400134\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,8 +26,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Film.cs",
+              "DocumentMoniker": "D:\\TP KPL SEMS 4\\TP_MODUL10_103022400134\\TP_MODUL10_103022400134\\Film.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022400134\\Film.cs",
+              "ToolTip": "D:\\TP KPL SEMS 4\\TP_MODUL10_103022400134\\TP_MODUL10_103022400134\\Film.cs",
+              "RelativeToolTip": "TP_MODUL10_103022400134\\Film.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T21:06:42.223Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
@@ -18,6 +49,45 @@
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FilmController.cs",
+              "DocumentMoniker": "D:\\TP KPL SEMS 4\\TP_MODUL10_103022400134\\TP_MODUL10_103022400134\\FilmController.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022400134\\FilmController.cs",
+              "ToolTip": "D:\\TP KPL SEMS 4\\TP_MODUL10_103022400134\\TP_MODUL10_103022400134\\FilmController.cs",
+              "RelativeToolTip": "TP_MODUL10_103022400134\\FilmController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T21:07:06.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\TP KPL SEMS 4\\TP_MODUL10_103022400134\\TP_MODUL10_103022400134\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022400134\\WeatherForecast.cs",
+              "ToolTip": "D:\\TP KPL SEMS 4\\TP_MODUL10_103022400134\\TP_MODUL10_103022400134\\WeatherForecast.cs",
+              "RelativeToolTip": "TP_MODUL10_103022400134\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T21:04:00.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TP KPL SEMS 4\\TP_MODUL10_103022400134\\TP_MODUL10_103022400134\\Program.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022400134\\Program.cs",
+              "ToolTip": "D:\\TP KPL SEMS 4\\TP_MODUL10_103022400134\\TP_MODUL10_103022400134\\Program.cs",
+              "RelativeToolTip": "TP_MODUL10_103022400134\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T21:03:58.863Z",
+              "EditorCaption": ""
             }
           ]
         }
